@@ -84,7 +84,7 @@ jobs:
         #run: mvn -f ./app/ clean install 
         run: mvn -f ./app/ clean install -P ${{needs.info-environment.outputs.maven_profile}}
       - name: Log in to the Container registry
-        uses: docker/login-action@65b78e6e13532edd9afa3aa52ac7964289d1a9c1
+        uses: docker/login-action@9f4a8ea54ed9055d5f86c993e1f2ffa674f98344
         with:
           registry: ${{ env.REGISTRY_DOCKER }}
           username: ${{ github.actor }}
