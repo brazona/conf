@@ -91,7 +91,7 @@ jobs:
           password: ${{ secrets.GITHUB_TOKEN }}
 
       - name: Build Docker Image
-        uses: docker/build-push-action@3b5e8027fcad23fda98b2e3ac259d8d67585f671
+        uses: docker/build-push-action@bcafcacb16a39f128d818304e6c9c0c18556b85f
         env:
           TAG_IMAGE: ${{needs.generate-tag.outputs.tag}}
         with:
